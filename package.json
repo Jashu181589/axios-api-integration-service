@@ -1,0 +1,23 @@
+{
+  "name": "axios-api-integration-service",
+  "version": "1.0.0",
+  "description": "Lightweight Node.js API integration service using Axios to query an upstream catalog",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "axios",
+    "http-client",
+    "catalog",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "axios": "0.27.2"
+  }
+}
